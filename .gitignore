@@ -1,0 +1,65 @@
+# ==============================================================================
+# Node / Angular Dependencies & Build Outputs
+# ==============================================================================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+frontend/.angular/
+.angular/
+out-tsc/
+frontend/out-tsc/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================================================================
+# Java / Maven / Spring Boot Build Outputs
+# ==============================================================================
+target/
+backend/target/
+*.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+replay_pid*
+dependency-reduced-pom.xml
+
+# ==============================================================================
+# Environment & Secrets
+# ==============================================================================
+.env
+.env.*
+*.local
+application-local.properties
+application-secrets.properties
+
+# ==============================================================================
+# IDE, Editor & OS Generated Files
+# ==============================================================================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================================================
+# Logs & Temporary Files
+# ==============================================================================
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
